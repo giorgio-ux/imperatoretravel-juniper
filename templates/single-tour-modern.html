@@ -1,0 +1,50 @@
+<!-- wp:template-part {"slug":"header","tagName":"header"} /-->
+
+<!-- wp:group {"tagName":"main","align":"full","className":"imp-tour-modern-page","layout":{"type":"default"}} -->
+<main class="wp-block-group alignfull imp-tour-modern-page">
+
+  <!-- wp:cover {"useFeaturedImage":true,"dimRatio":35,"minHeight":520,"contentPosition":"center center","align":"full","className":"imp-dest-hero imp-tour-modern-hero"} -->
+  <div class="wp-block-cover alignfull imp-dest-hero imp-tour-modern-hero">
+    <span aria-hidden="true" class="wp-block-cover__background has-background-dim-35 has-background-dim"></span>
+    <div class="wp-block-cover__inner-container">
+
+      <!-- wp:group {"layout":{"type":"constrained","contentSize":"1200px"}} -->
+      <div class="wp-block-group">
+
+        <!-- wp:post-title {"level":1,"className":"imp-dest-hero__title"} /-->
+
+        <!-- wp:group {"className":"imp-tour-modern-hero__meta","layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"space-between"}} -->
+        <div class="wp-block-group imp-tour-modern-hero__meta">
+
+          <!-- wp:buttons {"layout":{"type":"flex","justifyContent":"left"}} -->
+          <div class="wp-block-buttons">
+            <!-- wp:button {"url":"#itinerary","className":"is-style-outline"} -->
+            <div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="#itinerary">Itinerario</a></div>
+            <!-- /wp:button -->
+          </div>
+          <!-- /wp:buttons -->
+
+          <!-- wp:post-excerpt {"moreText":"","showMoreOnNewLine":false,"className":"imp-dest-hero__excerpt"} /-->
+
+        </div>
+        <!-- /wp:group -->
+
+      </div>
+      <!-- /wp:group -->
+
+    </div>
+  </div>
+  <!-- /wp:cover -->
+
+  <!-- wp:group {"className":"imp-dest-body imp-tour-modern-body","layout":{"type":"constrained","contentSize":"1400px"}} -->
+  <div class="wp-block-group imp-dest-body imp-tour-modern-body">
+    <!-- wp:shortcode -->
+    [imp_tour_single_modern]
+    <!-- /wp:shortcode -->
+  </div>
+  <!-- /wp:group -->
+
+</main>
+<!-- /wp:group -->
+
+<!-- wp:template-part {"slug":"footer","tagName":"footer"} /-->

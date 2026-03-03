@@ -1,0 +1,23 @@
+.imp-destination-tours-editor{
+  border: 1px dashed rgba(0,0,0,0.25);
+  padding: 14px;
+  border-radius: 10px;
+  background: #fff;
+}
+.imp-destination-tours-editor__meta{
+  display:flex;
+  gap: 8px;
+  align-items:center;
+  font-size: 12px;
+  opacity: 0.75;
+  margin-top: 6px;
+}
+.imp-destination-tours-editor__hint{
+  margin: 10px 0 0;
+  font-size: 12px;
+  opacity: 0.85;
+}
+
+.imp-tour-grid--compact{
+  margin-top: 18px;
+}

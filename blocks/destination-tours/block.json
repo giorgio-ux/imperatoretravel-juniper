@@ -1,0 +1,29 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 2,
+  "name": "imperatore/destination-tours",
+  "title": "Tour della destinazione (automatico per regione)",
+  "category": "widgets",
+  "icon": "admin-site-alt3",
+  "description": "Mostra una griglia di Tour filtrati per Regione (tassonomia: destinazioni/regione).",
+  "supports": {
+    "html": false
+  },
+  "attributes": {
+    "useCurrentTerm": {
+      "type": "boolean",
+      "default": true
+    },
+    "termId": {
+      "type": "number",
+      "default": 0
+    },
+    "limit": {
+      "type": "number",
+      "default": 12
+    }
+  },
+  "editorScript": "file:./editor.js",
+  "style": "file:./style.css",
+  "render": "file:./render.php"
+}
